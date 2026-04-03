@@ -1,0 +1,30 @@
+# Maven
+tms-backend/target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Node
+tms-frontend/node_modules/
+tms-frontend/dist/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+*.env
+.env.local
+
+# Build
+*.class
+*.war
